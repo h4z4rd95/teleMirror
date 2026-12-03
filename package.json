@@ -14,14 +14,14 @@
         "format": "prettier --write . --config .prettierrc --ignore-path .prettierignore --cache"
     },
     "dependencies": {
-        "axios": "^1.6.0",
+        "axios": "^1.20.0",
         "cheerio": "^1.2.0",
-        "express": "^4.22.1",
+        "express": "^4.22.3",
         "prettier": "^3.8.3"
     },
     "devDependencies": {
-        "electron": "^41.5.0",
-        "electron-builder": "^26.8.1"
+        "electron": "^42.11.16",
+        "electron-builder": "^26.18.0"
     },
     "build": {
         "appId": "com.tele-mirror.app",
